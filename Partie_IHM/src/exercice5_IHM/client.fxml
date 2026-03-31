@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.canvas.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="exercice5_IHM.ClientController" alignment="CENTER">
+    <TextArea fx:id="programTextArea" prefHeight="200" prefWidth="300" promptText="Entrez votre script ici..." />
+    
+    <HBox spacing="10" alignment="CENTER">
+    <Button fx:id="loadButton" text="Charger fichier" onAction="#handleLoadFile"/>
+    <Button fx:id="sendButton" text="Envoyer Script" onAction="#handleSendProgram" />
+    <Button fx:id="stepByStepButton" text="Mode Pas-à-pas" onAction="#handleStepByStep" />
+    <Button fx:id="execButton" text="Exécuter Tout" onAction="#handleExecute" />
+    </HBox>
+    <Canvas fx:id="resultCanvas" width="200" height="200" />
+    <ImageView fx:id="resultImageView" fitWidth="200" fitHeight="200" />
+</VBox>
